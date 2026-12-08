@@ -101,20 +101,17 @@ RA=7.2KΩ, RB= 3.6KΩ
 
   **CIRCUIT DIAGRAM**
 
-<img width="1600" height="1576" alt="image" src="https://github.com/user-attachments/assets/c172c592-8134-4425-81ed-d509e855d5c3" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af1d4623-f88b-41c9-8ab7-e52a67d5f771" />
 
   **MODEL GRAPH:**
 
 <img width="1549" height="1600" alt="image" src="https://github.com/user-attachments/assets/9c20d694-72af-4418-a646-b39e776a932d" />
 
   **TABULATION:**
-<img width="1600" height="799" alt="image" src="https://github.com/user-attachments/assets/95828925-7594-49e0-92ba-5ca0631fa1b4" />
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2d1204af-72e1-4314-98d3-4e5e757b340f" />
 
   **GRAPH:**
-<img width="1599" height="1508" alt="image" src="https://github.com/user-attachments/assets/b9d2bebe-e86f-4c46-83ea-fa9e6d886845" />
-
-
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bfbb22f9-8607-4804-b298-8d59d69a1c08" />
 
 **RESULT:**
 Thus the Astable and Monostable multivibrator is designed and tested using 555 timer IC
