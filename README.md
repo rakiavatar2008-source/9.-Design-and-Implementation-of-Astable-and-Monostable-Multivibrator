@@ -107,8 +107,8 @@ RA=7.2KΩ, RB= 3.6KΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7755592e-4a56-4f5e-a1cb-207b352617d2" />
 
   **TABULATION:**
-![Uploading image.png…]()
-
+ 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/523545ab-ee34-4a26-a7cf-160430136f4f" />
   **GRAPH:**
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bfbb22f9-8607-4804-b298-8d59d69a1c08" />
 
