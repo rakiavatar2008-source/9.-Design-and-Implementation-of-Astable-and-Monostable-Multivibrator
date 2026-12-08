@@ -104,11 +104,10 @@ RA=7.2KΩ, RB= 3.6KΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af1d4623-f88b-41c9-8ab7-e52a67d5f771" />
 
   **MODEL GRAPH:**
-
-<img width="1549" height="1600" alt="image" src="https://github.com/user-attachments/assets/9c20d694-72af-4418-a646-b39e776a932d" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7755592e-4a56-4f5e-a1cb-207b352617d2" />
 
   **TABULATION:**
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2d1204af-72e1-4314-98d3-4e5e757b340f" />
+![Uploading image.png…]()
 
   **GRAPH:**
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bfbb22f9-8607-4804-b298-8d59d69a1c08" />
