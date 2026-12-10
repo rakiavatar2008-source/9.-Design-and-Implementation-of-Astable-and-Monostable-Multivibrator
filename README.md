@@ -74,46 +74,29 @@ RA=7.2KΩ, RB= 3.6KΩ
 5.	Theoretically calculate the pulse duration as T=1.1 RAC
 
 
-**PIN DIAGRAM:**
-
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bf385826-715a-42f4-b32c-f9451d572bcd" />
-
-
-**MONOSTABLE MULTIVIBRATOR:**
 
   **CIRCUIT DIAGRAM**
-<img width="1544" height="1600" alt="image" src="https://github.com/user-attachments/assets/8750f862-58b3-4029-9ed6-1603de00acb8" />
+<img width="1600" height="864" alt="WhatsApp Image 2026-12-08 at 8 17 05 AM" src="https://github.com/user-attachments/assets/6665de5b-18f7-433d-ad3e-2d361d672c74" />
 
+MODEL GRAPH:
+<img width="1600" height="1087" alt="WhatsApp Image 2026-12-08 at 8 17 08 AM" src="https://github.com/user-attachments/assets/9c81ab4e-870c-4539-8359-abebc4078584" />
+GRAPH
+<img width="1531" height="1600" alt="WhatsApp Image 2026-12-08 at 8 17 09 AM" src="https://github.com/user-attachments/assets/bba33ec3-f514-482e-bd78-4f223d9b4748" />
 
-  **MODEL GRAPH:**
-<img width="1600" height="1490" alt="image" src="https://github.com/user-attachments/assets/612f4a5c-5893-444e-ab27-0556ec772c4d" />
+TABULATION:
+<img width="1302" height="471" alt="WhatsApp Image 2026-12-08 at 8 17 08 AM (1)" src="https://github.com/user-attachments/assets/91852afe-0434-4989-b54d-cee485627b91" />
 
+<img width="1275" height="1650" alt="image" src="https://github.com/user-attachments/assets/dca637bb-e105-4023-8a82-994ca20cdf76" />
 
-  **TABULATION:**
-<img width="1600" height="1049" alt="image" src="https://github.com/user-attachments/assets/cb40d171-86eb-4db6-b8f6-1a6733e3dec3" />
-
-
-  **GRAPH:**
- <img width="1599" height="1460" alt="image" src="https://github.com/user-attachments/assets/0c14de76-3dd1-42d1-be43-1a16073b7fe7" />
-
-**ASTABLE MULTIVIBRATOR:**
-
-
-  **CIRCUIT DIAGRAM**
-
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af1d4623-f88b-41c9-8ab7-e52a67d5f771" />
-
-  **MODEL GRAPH:**
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7755592e-4a56-4f5e-a1cb-207b352617d2" />
-
-  **TABULATION:**
+  
  
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/523545ab-ee34-4a26-a7cf-160430136f4f" />
-  **GRAPH:**
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bfbb22f9-8607-4804-b298-8d59d69a1c08" />
+
+
+
 
 **RESULT:**
 Thus the Astable and Monostable multivibrator is designed and tested using 555 timer IC
 
  
+
 
